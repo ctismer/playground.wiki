@@ -23,14 +23,15 @@ If you are working at eHealth, you need several tools.
   multiple identities and need to switch to the right one, often.
 
 - you will become subscribed to very many github repositories. Be prepared to set up filters
-  for those which are most relevant for you. The problem is that you are usually the same
-  person on github, but you have multiple gmail accounts.
+  for those which are most relevant for you. The problem is that you are usually still the
+  same personality on github, that now receives notifications from a lot of new subsribed
+  repositories.
 
   It seems to be a valid alternative to create a new github user just for ehealth
   and keep the gmail and github accounts separate. XXX will try that at some point.
 
-- The directory of documentation:
-  https://drive.google.com/drive/u/1/folders/0B40AhgsIbVk2fklYeEFjLWNSekpXTUpZS2E3WExEMXZDOE5NZk8xYWoyU2RJRDFURlNDalk
+- The [**directory of documentation**]
+  (https://drive.google.com/drive/u/1/folders/0B40AhgsIbVk2fklYeEFjLWNSekpXTUpZS2E3WExEMXZDOE5NZk8xYWoyU2RJRDFURlNDalk):
 
   You should add that folder to [**My Drive**](https://drive.google.com/drive/u/1/my-drive)
   for easy access.
@@ -40,7 +41,8 @@ If you are working at eHealth, you need several tools.
   (https://docs.google.com/spreadsheets/d/1p7n7yaBO8LEsabhUxuDISfmfXSk2PdHQcMqQYJpdmac/edit#gid=1790878874)
   file quite often. The file lives in google docs and is only accessible if you are logged
   into your `<username>@ehealthnigeria.org` account. This file contains a lot of restricted
-  info.
+  info. It makes sense to put that into [**My Drive**](https://drive.google.com/drive/u/1/my-drive)
+  as well or even pin it to the bookmarks bar of your browser.
 
 ### Some unsorted notes:
 
